@@ -1,20 +1,20 @@
 {
-  "name": "suffix_trees",
-  "package": "suffix-trees",
-  "version": "1.0.0",
-  "title": "مكتبة suffix_trees — مكتبة suffix_trees للغة APL للغة APL",
-  "description": "مكتبة suffix_trees للغة APL. كلمات عربية للغة APL تلف حزمة suffix_trees.",
-  "entry": "suffix_trees_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "suffix-trees"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "suffix_trees"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-suffix_trees"
+ "name": "suffix_trees",
+ "package": "suffix-trees",
+ "version": "1.0.0",
+ "title": "مكتبة suffix_trees للغة APL",
+ "description": "مكتبة suffix_trees للغة APL. كلمات عربية للغة APL تلف حزمة suffix_trees.",
+ "entry": "suffix_trees_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "suffix-trees"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "suffix_trees"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-suffix_trees"
 }
